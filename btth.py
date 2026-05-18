@@ -1,0 +1,23 @@
+import random
+print("--- HỆ THỐNG NHẬP THÔNG TIN BỆNH NHÂN ---")
+ten_benh_nhan = input("Nhập tên bệnh nhân: ")
+gioi_tinh = input("Nhập giới tính: ")
+nam_sinh = int(input("Nhập năm sinh: "))                 
+sdt = input("Nhập số điện thoại: ")
+email = input("Nhập email: ")
+trieu_chung = input("Nhập triệu chứng ban đầu: ")
+chi_phi = float(input("Nhập chi phí khám (VD: 150000): "))
+so_ngau_nhien = f"{random.randint(0, 999):03d}"
+ma_benh_nhan = f"BN{nam_sinh}{so_ngau_nhien}"
+print("\n==========================================================")
+print("                    THẺ BỆNH NHÂN")
+print("==========================================================")
+print(f"Mã bệnh nhân   : {ma_benh_nhan:<20} | Kiểu: {type(ma_benh_nhan)}")
+print(f"Tên bệnh nhân  : {ten_benh_nhan:<20} | Kiểu: {type(ten_benh_nhan)}")
+print(f"Giới tính      : {gioi_tinh:<20} | Kiểu: {type(gioi_tinh)}")
+print(f"Năm sinh       : {nam_sinh:<20} | Kiểu: {type(nam_sinh)}")
+print(f"Số điện thoại  : {sdt:<20} | Kiểu: {type(sdt)}")
+print(f"Email          : {email:<20} | Kiểu: {type(email)}")
+print(f"Triệu chứng    : {trieu_chung:<20} | Kiểu: {type(trieu_chung)}")
+print(f"Chi phí khám   : {chi_phi:<20} | Kiểu: {type(chi_phi)}")
+print("==========================================================")
